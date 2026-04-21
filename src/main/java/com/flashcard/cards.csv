@@ -1,0 +1,8 @@
+Which pattern defines the skeleton of an algorithm?,Template
+Which pattern simplifies a complex subsystem?,Facade
+Which pattern wraps an object to add behavior?,Decorator
+Which pattern ensures only one instance exists?,Singleton
+Which pattern allows interchangeable algorithms?,Strategy
+Which pattern converts one interface to another?,Adapter
+Which pattern lets objects communicate via a mediator?,Mediator
+Which pattern creates objects without specifying class?,Factory

@@ -1,0 +1,22 @@
+# 1. Maven-ий үр дүн (Build output)
+# Энэ хавтас доторх .jar болон тайлангууд GitHub-д хэрэггүй
+target/
+
+# 2. IntelliJ IDEA болон VS Code-ийн тохиргооны файлууд
+# Эдгээр нь зөвхөн таны компьютер дээрх тохиргоо юм
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# 3. Эмхэтгэсэн файлууд (Compiled files)
+*.class
+
+# 4. Лог файлууд (Log files)
+*.log
+
+# 5. Системийн файлууд
+.DS_Store
+Thumbs.db
